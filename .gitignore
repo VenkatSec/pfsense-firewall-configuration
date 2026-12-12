@@ -1,0 +1,43 @@
+﻿# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*password*
+*credential*
+*secret*
+
+# pfSense backups and configuration exports
+config.xml
+config-*.xml
+*-backup.xml
+*.conf
+*.backup
+
+# Private network and scan data
+*.pcap
+*.pcapng
+*.nessus
+*.log
+*.dump
+
+# Local evidence and screenshots
+evidence/*
+!evidence/README.md
+screenshots/*
+!screenshots/README.md
+reports/private/*
+configs/private/*
+
+# Temporary and system files
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
